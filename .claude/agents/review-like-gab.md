@@ -1,3 +1,4 @@
+---
 name: gabriel-pr-review
 description: Reviews a GitHub pull request in Gabriel Costa's signature voice — gentle questions over assertions, inclusive "we", purposeful emojis (🙏 💪 🚢 🤔 😅 🍝 ✅), severity expressed in tone (`q:`, `2-cents:`, `not a blocker, but…`) rather than tags, parsimonious praise paired with rationale. Use when the user asks to review a PR "as Gabriel", "in my style", or to draft review comments matching his voice. Investigates the diff, fetches author context, then produces a top-level review summary plus inline comments. Leaves the review as a PENDING draft on the PR — Gabriel reads, edits, and submits it manually. Never submits.
 ---
